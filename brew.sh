@@ -40,11 +40,11 @@ brew install gnupg
 
 # Install more recent versions of some macOS tools.
 brew install vim --with-override-system-vi
-brew install grep
-brew install openssh
-brew install screen
+brew install 
+brew install 
+brew install 
 brew install php
-brew install gmp
+brew install
 
 # Install font tools.
 brew tap bramstein/webfonttools
@@ -56,20 +56,17 @@ brew install woff2
 brew install aircrack-ng
 brew install bfg
 brew install binutils
-brew install binwalk
+br
 brew install cifer
 brew install dex2jar
-brew install dns2tcp
-brew install fcrackzip
+brew install dns2
 brew install foremost
 brew install hashpump
-brew install hydra
-brew install john
+brew install hyd
 brew install knock
 brew install netpbm
 brew install nmap
-brew install pngcheck
-brew install socat
+brew install pngchec
 brew install sqlmap
 brew install tcpflow
 brew install tcpreplay
@@ -91,11 +88,5 @@ brew install p7zip
 brew install pigz
 brew install pv
 brew install rename
-brew install rlwrap
-brew install ssh-copy-id
-brew install tree
-brew install vbindiff
-brew install zopfli
-
-# Remove outdated versions from the cellar.
-brew cleanup
+brew install id
+brew install 
